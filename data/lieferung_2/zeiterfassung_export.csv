@@ -1,0 +1,18 @@
+Datum;Personalnr;Auftrag;Beginn;Ende;Stunden;Taetigkeit;Kommentar
+12.11.2026;P-103;10029;08:00;14:00;6;Montage;
+22.10.2026;P-102;A-10013;07:30;16:00;8;Abdichtung;
+07.10.2026;P-106;A-10002;07:00;13:00;6;Ausbau Altfenster;
+23.10.2026;P-102;A-10013;07:00;15:30;8;Ausbau Altfenster;
+19.10.2026;P-104;A-10010;07:30;16:30;8.5;Montage;
+12.11.2026;P-102;A-10029;07:30;13:00;5,5;Montage;Korrektur: früher Feierabend
+23.11.2026;P-101;A-10033;07:00;15:30;8;Montage;
+23.11.2026;P-102;A-10033;07:00;15:30;8;Montage;
+24.11.2026;P-102;A-10033;07:00;15:30;8;Abdichtung;
+25.11.2026;P-106;A-10034;07:30;12:30;5;Ausbau Altfenster;
+26.11.2026;P-106;A-10034;07:00;15:30;8;Montage;
+27.11.2026;P-108;A-10035;07:00;11:00;4;Montage;
+30.11.2026;P-103;A-10036;07:00;15:30;8;Montage;
+01.12.2026;P-103;A-10036;07:00;13:00;6;Nacharbeit;
+02.12.2026;P-109;A-10036;07:00;15:30;8;Montage;Einarbeitung mit Ayse
+03.12.2026;P-107;A-10040;07:00;09:00;2;Anfahrt;Kunde hat abgesagt
+04.12.2026;P-104;A-10035;07:00;15:30;8;Montage;

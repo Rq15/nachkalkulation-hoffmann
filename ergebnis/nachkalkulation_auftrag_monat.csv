@@ -1,0 +1,45 @@
+﻿auftragsnr;kunde;ort;auftragsart;status;monat;sollstunden;ist_stunden_intern;ist_stunden_krause;ist_stunden;ist_stunden_kumuliert;reststunden;kosten_intern;kosten_krause;kosten;kosten_kumuliert;erloes;deckungsbeitrag_kumuliert;vorlaeufig
+A-10001;Stadtwerke Mainz;Mainz;Reparatur;abgeschlossen;2026-10-01;2,00;2,00;0,00;2,00;2,00;0,00;96,00;0,00;96,00;96,00;1770,14;1674,14;nein
+A-10002;Privat;Darmstadt;Fenstertausch;abgeschlossen;2026-10-01;40,00;54,50;0,00;54,50;54,50;-14,50;2578,50;0,00;2578,50;2578,50;8359,90;5781,40;nein
+A-10003;Privat;Frankfurt;Reparatur;abgeschlossen;2026-10-01;3,00;4,00;0,00;4,00;4,00;-1,00;180,00;0,00;180,00;180,00;1077,85;897,85;nein
+A-10004;Privat;Mainz;Reparatur;abgeschlossen;2026-10-01;2,00;2,00;0,00;2,00;2,00;0,00;102,00;0,00;102,00;102,00;3711,63;3609,63;nein
+A-10005;Privat;Mainz;Rollladen;abgeschlossen;2026-10-01;4,00;7,00;0,00;7,00;7,00;-3,00;322,00;0,00;322,00;322,00;5162,31;4840,31;nein
+A-10006;Privat;Darmstadt;Rollladen;abgeschlossen;2026-10-01;8,00;11,00;0,00;11,00;11,00;-3,00;495,00;0,00;495,00;495,00;4371,34;3876,34;nein
+A-10007;Privat;Mainz;Reparatur;abgeschlossen;2026-10-01;3,00;3,00;0,00;3,00;3,00;0,00;144,00;0,00;144,00;144,00;2940,29;2796,29;nein
+A-10008;Stadtwerke Mainz;Rüsselsheim;Rollladen;abgeschlossen;2026-10-01;6,00;16,00;0,00;16,00;16,00;-10,00;827,04;0,00;827,04;827,04;2923,54;2096,50;nein
+A-10009;Hausverwaltung Kessler;Bad Homburg;Reparatur;abgeschlossen;2026-10-01;4,00;5,00;0,00;5,00;5,00;-1,00;250,00;0,00;250,00;250,00;2432,66;2182,66;nein
+A-10010;Hausverwaltung Kessler;Rüsselsheim;Wintergarten;abgeschlossen;2026-10-01;72,00;97,00;55,50;152,50;152,50;-80,50;4722,00;3441,00;8163,00;8163,00;8794,72;631,72;nein
+A-10011;Stadtwerke Mainz;Eltville;Fenstertausch;abgeschlossen;2026-10-01;24,00;26,00;0,00;26,00;26,00;-2,00;1307,00;0,00;1307,00;1307,00;5780,69;4473,69;nein
+A-10012;Hausverwaltung Kessler;Bad Homburg;Haustür;abgeschlossen;2026-10-01;6,00;5,00;0,00;5,00;5,00;1,00;230,00;0,00;230,00;230,00;6011,74;5781,74;nein
+A-10013;Wohnbau Rhein-Main GmbH;Frankfurt;Wintergarten;storniert;2026-10-01;80,00;103,00;0,00;103,00;103,00;-23,00;5192,50;0,00;5192,50;5192,50;0,00;-5192,50;nein
+A-10014;Privat;Rüsselsheim;Reparatur;abgeschlossen;2026-10-01;3,00;8,00;0,00;8,00;8,00;-5,00;432,00;0,00;432,00;432,00;4848,60;4416,60;nein
+A-10015;Privat;Hofheim;Fenstertausch;abgeschlossen;2026-10-01;16,00;21,00;0,00;21,00;21,00;-5,00;1064,00;0,00;1064,00;1064,00;4203,51;3139,51;nein
+A-10016;Privat;Frankfurt;Fenstertausch;abgeschlossen;2026-10-01;32,00;42,00;12,00;54,00;54,00;-22,00;2089,50;744,00;2833,50;2833,50;5429,35;2595,85;nein
+A-10017;Privat;Frankfurt;Fenstertausch;abgeschlossen;2026-10-01;16,00;10,00;0,00;10,00;10,00;6,00;486,00;0,00;486,00;486,00;3199,90;2713,90;nein
+A-10018;Privat;Rüsselsheim;Fenstertausch;abgeschlossen;2026-10-01;16,00;17,00;0,00;17,00;17,00;-1,00;773,00;0,00;773,00;773,00;4793,64;4020,64;nein
+A-10019;Privat;Frankfurt;Haustür;abgeschlossen;2026-10-01;6,00;8,00;0,00;8,00;8,00;-2,00;368,00;0,00;368,00;368,00;1808,26;1440,26;nein
+A-10020;Wohnbau Rhein-Main GmbH;Darmstadt;Haustür;abgeschlossen;2026-10-01;10,00;10,00;0,00;10,00;10,00;0,00;540,00;0,00;540,00;540,00;5025,59;4485,59;nein
+A-10020;Wohnbau Rhein-Main GmbH;Darmstadt;Haustür;abgeschlossen;2026-11-01;10,00;3,00;0,00;3,00;13,00;-3,00;162,00;0,00;162,00;702,00;5025,59;4323,59;nein
+A-10021;Hausverwaltung Kessler;Mainz;Reparatur;abgeschlossen;2026-11-01;0,00;6,00;0,00;6,00;6,00;-6,00;276,00;0,00;276,00;276,00;5039,00;4763,00;nein
+A-10022;Wohnbau Rhein-Main GmbH;Wiesbaden;Haustür;abgeschlossen;2026-11-01;6,00;7,00;0,00;7,00;7,00;-1,00;350,00;0,00;350,00;350,00;6045,18;5695,18;nein
+A-10023;Privat;Eltville;Fenstertausch;abgeschlossen;2026-11-01;16,00;14,00;8,00;22,00;22,00;-6,00;740,00;496,00;1236,00;1236,00;3759,14;2523,14;nein
+A-10024;Privat;Bad Homburg;Haustür;abgeschlossen;2026-11-01;10,00;12,50;0,00;12,50;12,50;-2,50;562,50;0,00;562,50;562,50;5332,88;4770,38;nein
+A-10025;Privat;Wiesbaden;Haustür;abgeschlossen;2026-11-01;6,00;7,00;0,00;7,00;7,00;-1,00;350,00;0,00;350,00;350,00;5037,66;4687,66;nein
+A-10026;Wohnbau Rhein-Main GmbH;Darmstadt;Reparatur;abgeschlossen;2026-11-01;3,00;12,00;0,00;12,00;12,00;-9,00;544,00;0,00;544,00;544,00;1919,43;1375,43;nein
+A-10027;Hausverwaltung Kessler;Mainz;Haustür;abgeschlossen;2026-11-01;6,00;6,00;0,00;6,00;6,00;0,00;294,00;0,00;294,00;294,00;1833,41;1539,41;nein
+A-10028;Privat;Bad Homburg;Fenstertausch;abgeschlossen;2026-11-01;16,00;21,00;0,00;21,00;21,00;-5,00;1038,00;0,00;1038,00;1038,00;3667,32;2629,32;nein
+A-10029;Privat;Bad Homburg;Fenstertausch;in Arbeit;2026-11-01;24,00;24,00;0,00;24,00;24,00;0,00;1242,50;0,00;1242,50;1242,50;6370,78;5128,28;ja
+A-10030;Stadtwerke Mainz;Wiesbaden;Reparatur;abgeschlossen;2026-11-01;2,00;3,00;8,00;11,00;11,00;-9,00;144,00;496,00;640,00;640,00;5699,00;5059,00;nein
+A-10031;Wohnbau Rhein-Main GmbH;Wiesbaden;Reparatur;in Arbeit;2026-11-01;3,00;3,00;0,00;3,00;3,00;0,00;144,00;0,00;144,00;144,00;5360,14;5216,14;ja
+A-10033;Privat;Hofheim;Fenstertausch;in Arbeit;2026-11-01;24,00;51,00;0,00;51,00;51,00;-27,00;2587,00;0,00;2587,00;2587,00;7100,48;4513,48;ja
+A-10034;Stadtwerke Mainz;Rüsselsheim;Wintergarten;in Arbeit;2026-11-01;80,00;109,00;58,00;167,00;167,00;-87,00;5649,00;3596,00;9245,00;9245,00;7171,99;-2073,01;ja
+A-10034;Stadtwerke Mainz;Rüsselsheim;Wintergarten;in Arbeit;2026-12-01;80,00;0,00;16,00;16,00;183,00;-103,00;0,00;1024,00;1024,00;10269,00;7171,99;-3097,01;ja
+A-10035;Privat;Darmstadt;Rollladen;in Arbeit;2026-11-01;6,00;12,00;0,00;12,00;12,00;-6,00;620,00;0,00;620,00;620,00;2086,85;1466,85;ja
+A-10035;Privat;Darmstadt;Rollladen;in Arbeit;2026-12-01;6,00;8,00;0,00;8,00;20,00;-14,00;368,00;0,00;368,00;988,00;2086,85;1098,85;ja
+A-10036;Hausverwaltung Kessler;Rüsselsheim;Fenstertausch;in Arbeit;2026-11-01;32,00;44,00;0,00;44,00;44,00;-12,00;2108,50;0,00;2108,50;2108,50;4265,20;2156,70;ja
+A-10036;Hausverwaltung Kessler;Rüsselsheim;Fenstertausch;in Arbeit;2026-12-01;32,00;14,00;0,00;14,00;58,00;-26,00;676,00;0,00;676,00;2784,50;4265,20;1480,70;ja
+A-10040;Privat;Wiesbaden;Wintergarten;storniert;2026-12-01;72,00;2,00;4,00;6,00;6,00;66,00;96,00;256,00;352,00;352,00;0,00;-352,00;nein
+GEMEINKOSTEN;;;;;2026-10-01;;0,00;3,00;3,00;3,00;;0,00;186,00;186,00;186,00;;;
+NICHT ZUGEORDNET;;;;;2026-10-01;;4,00;0,00;4,00;4,00;;196,00;0,00;196,00;196,00;;;
+NICHT ZUGEORDNET;;;;;2026-11-01;;8,00;10,00;18,00;22,00;;392,00;620,00;1012,00;1208,00;;;
+NICHT ZUGEORDNET;;;;;2026-12-01;;0,00;6,00;6,00;28,00;;0,00;384,00;384,00;1592,00;;;

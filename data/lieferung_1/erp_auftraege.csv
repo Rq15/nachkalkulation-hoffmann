@@ -1,0 +1,41 @@
+Auftragsnr;Kunde;Ort;Auftragsart;Plandatum;Sollstunden;Auftragswert_EUR;Status
+A-10001;Stadtwerke Mainz;Mainz;Reparatur;01.10.2026;2;1770,14;abgeschlossen
+A-10002;Privat;Darmstadt;Fenstertausch;02.10.2026;40;8359,90;abgeschlossen
+A-10003;Privat;Frankfurt;Reparatur;04.10.2026;3;1077,85;abgeschlossen
+A-10004;Privat;Mainz;Reparatur;05.10.2026;2;3711,63;abgeschlossen
+A-10005;Privat;Mainz;Rollladen;07.10.2026;8;5162,31;abgeschlossen
+A-10006;Privat;Darmstadt;Rollladen;08.10.2026;8;4371,34;abgeschlossen
+A-10007;Privat;Mainz;Reparatur;10.10.2026;3;2940,29;abgeschlossen
+A-10008;Stadtwerke Mainz;Rüsselsheim;Rollladen;11.10.2026;6;2923,54;abgeschlossen
+A-10009;Hausverwaltung Kessler;Bad Homburg;Reparatur;13.10.2026;4;2432,66;abgeschlossen
+A-10010;Hausverwaltung Kessler;Rüsselsheim;Wintergarten;14.10.2026;72;8794,72;abgeschlossen
+A-10011;Stadtwerke Mainz;Eltville;Fenstertausch;16.10.2026;24;5780,69;abgeschlossen
+A-10012;Hausverwaltung Kessler;Bad Homburg;Haustür;17.10.2026;6;6011,74;abgeschlossen
+A-10013;Wohnbau Rhein-Main GmbH;Frankfurt;Wintergarten;19.10.2026;80;7625,40;storniert
+A-10014;Privat;Rüsselsheim;Reparatur;20.10.2026;3;4848,60;abgeschlossen
+A-10015;Privat;Hofheim;Fenstertausch;22.10.2026;16;4203,51;abgeschlossen
+A-10016;Privat;Frankfurt;Fenstertausch;23.10.2026;32;5429,35;abgeschlossen
+A-10017;Privat;Frankfurt;Fenstertausch;25.10.2026;16;3199,90;abgeschlossen
+A-10018;Privat;Rüsselsheim;Fenstertausch;26.10.2026;16;4793,64;abgeschlossen
+A-10019;Privat;Frankfurt;Haustür;28.10.2026;6;1808,26;abgeschlossen
+A-10020;Wohnbau Rhein-Main GmbH;Darmstadt;Haustür;29.10.2026;10;5025,59;abgeschlossen
+A-10021;Hausverwaltung Kessler;Mainz;Reparatur;31.10.2026;0;5039,00;abgeschlossen
+A-10022;Wohnbau Rhein-Main GmbH;Wiesbaden;Haustür;01.11.2026;6;6045,18;abgeschlossen
+A-10023;Privat;Eltville;Fenstertausch;03.11.2026;16;3759,14;abgeschlossen
+A-10024;Privat;Bad Homburg;Haustür;04.11.2026;10;5332,88;abgeschlossen
+A-10025;Privat;Wiesbaden;Haustür;06.11.2026;6;5037,66;abgeschlossen
+A-10026;Wohnbau Rhein-Main GmbH;Darmstadt;Reparatur;07.11.2026;3;1919,43;abgeschlossen
+A-10027;Hausverwaltung Kessler;Mainz;Haustür;09.11.2026;6;1833,41;abgeschlossen
+A-10028;Privat;Bad Homburg;Fenstertausch;10.11.2026;16;3667,32;abgeschlossen
+A-10029;Privat;Bad Homburg;Fenstertausch;12.11.2026;24;6370,78;in Arbeit
+A-10030;Stadtwerke Mainz;Wiesbaden;Reparatur;13.11.2026;2;5699,00;in Arbeit
+A-10031;Wohnbau Rhein-Main GmbH;Wiesbaden;Reparatur;15.11.2026;3;5360,14;in Arbeit
+A-10032;Hausverwaltung Kessler;Mainz;Fenstertausch;16.11.2026;16;3890,85;storniert
+A-10033;Privat;Hofheim;Fenstertausch;18.11.2026;24;7100,48;in Arbeit
+A-10034;Stadtwerke Mainz;Rüsselsheim;Wintergarten;19.11.2026;80;7171,99;in Arbeit
+A-10035;Privat;Darmstadt;Rollladen;21.11.2026;6;2086,85;in Arbeit
+A-10036;Hausverwaltung Kessler;Rüsselsheim;Fenstertausch;22.11.2026;32;4265,20;in Arbeit
+A-10037;Privat;Mainz;Fenstertausch;24.11.2026;16;2918,52;geplant
+A-10038;Stadtwerke Mainz;Rüsselsheim;Fenstertausch;25.11.2026;24;4230,56;geplant
+A-10039;Privat;Wiesbaden;Fenstertausch;27.11.2026;40;5817,09;geplant
+A-10040;Privat;Wiesbaden;Wintergarten;28.11.2026;72;9275,99;geplant

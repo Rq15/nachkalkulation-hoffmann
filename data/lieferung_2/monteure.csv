@@ -1,0 +1,10 @@
+personalnr;vorname;nachname;eintritt;austritt;stundensatz_intern;satz_gueltig_ab;team
+P-101;Thomas;Müller;2015-03-01;;54.00;2026-01-01;Nord
+P-102;Jörg;Schäfer;2018-07-15;;55.00;2026-11-01;Nord
+P-103;Ayşe;Demir;2020-01-01;;50.00;2026-01-01;Süd
+P-104;Thomas;Müller;2023-09-01;;46.00;2026-01-01;Süd
+P-105;Lukas;Weiß;2019-04-01;2026-10-31;51.00;2026-01-01;Nord
+P-106;Marek;Nowak;2021-02-01;;49.00;2026-01-01;Süd
+P-107;Sven;Kröger;2022-05-01;;48.00;2026-01-01;Nord
+P-108;Dragan;Ilić;2024-01-15;;45.00;2026-01-01;Nord
+P-109;Anna;Becker;2026-12-01;;47.00;2026-12-01;Süd
